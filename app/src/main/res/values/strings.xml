@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">University Book System</string>
+    <string name="dashboard_title">Dashboard Perpustakaan</string>
+</resources>
